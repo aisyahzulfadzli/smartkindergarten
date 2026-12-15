@@ -1,0 +1,2 @@
+D:/DATABACKUP_AISYAH/Documents/fyp1/app/android/app/.cxx/release/1ief6h64/x86_64/CMakeFiles/edit_cache.dir
+D:/DATABACKUP_AISYAH/Documents/fyp1/app/android/app/.cxx/release/1ief6h64/x86_64/CMakeFiles/rebuild_cache.dir

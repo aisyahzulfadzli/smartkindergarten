@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "470592069704",
+    "project_id": "smart-kindergarten-59c67",
+    "storage_bucket": "smart-kindergarten-59c67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:470592069704:android:af075b4ef5ff448958b87d",
+        "android_client_info": {
+          "package_name": "com.example.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAln-AnEmMLgPSLHYG3fIYvJ_opDTANzyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:470592069704:android:f70243d02f04811958b87d",
+        "android_client_info": {
+          "package_name": "com.example.smart_kindergarten"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAln-AnEmMLgPSLHYG3fIYvJ_opDTANzyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
